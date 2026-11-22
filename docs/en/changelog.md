@@ -2,6 +2,16 @@
 
 This page contains detailed release notes and related instructions for DyNode updates.
 
+## [v0.2.8.2](https://github.com/NordLandeW/DyNode/releases/tag/v0.2.8.2) (2026-11-22)
+
+This release includes bug fixes and improvements to performance and visuals.
+
+* Fixed a crash that could occur when recording video.
+  * Previously, if the encoder could not keep up, frames waiting to be encoded could build up until DyNode ran out of memory.
+* Improved the Dynamite style.
+  * The scoreboard and pause bar no longer obscure notes.
+  * Limiting the number of simultaneous hit frames and lights reduces stutter on dense charts.
+
 ## [v0.2.8.1](https://github.com/NordLandeW/DyNode/releases/tag/v0.2.8.1) (2026-11-19)
 
 This is a hotfix for v0.2.8.
