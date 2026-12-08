@@ -2,6 +2,13 @@
 
 本页面包含 DyNode 版本更新的详细说明与相关指引。
 
+## [v0.2.8.3](https://github.com/NordLandeW/DyNode/releases/tag/v0.2.8.3) (2026-12-08)
+
+该版本包含一些错误修复与性能改进。
+
+* 改善了保存项目时的卡顿问题。
+* 修复了一部分视觉问题。
+
 ## [v0.2.8.2](https://github.com/NordLandeW/DyNode/releases/tag/v0.2.8.2) (2026-11-22)
 
 该版本包含一些错误修复、性能与视觉改进。

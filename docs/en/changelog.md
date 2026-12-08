@@ -2,6 +2,13 @@
 
 This page contains detailed release notes and related instructions for DyNode updates.
 
+## [v0.2.8.3](https://github.com/NordLandeW/DyNode/releases/tag/v0.2.8.3) (2026-12-08)
+
+This release includes several bug fixes and performance improvements.
+
+* Reduced stuttering when saving projects.
+* Fixed some visual issues.
+
 ## [v0.2.8.2](https://github.com/NordLandeW/DyNode/releases/tag/v0.2.8.2) (2026-11-22)
 
 This release includes bug fixes and improvements to performance and visuals.
